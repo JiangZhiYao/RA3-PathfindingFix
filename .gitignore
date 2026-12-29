@@ -1,0 +1,35 @@
+# Build and release output
+/work/
+/dist/
+/release/
+/build/
+*.exe
+*.dll
+*.asi
+*.game
+*.big
+*.obj
+*.lib
+*.exp
+*.pdb
+*.map
+*.zip
+*.7z
+# Local installs, diagnostics, recordings and backups
+/Data/
+/backups/
+/removed-*/
+/installed.json
+*.log
+*.RA3Replay
+*.dmp
+# IDEs and Python
+.vs/
+.vscode/
+.idea/
+*.user
+.venv/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
